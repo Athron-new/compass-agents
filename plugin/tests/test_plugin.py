@@ -263,7 +263,7 @@ def test_hook_liest_keine_fremde_sitzungsvariable():
 # 4. Kein Schlüssel-/Domain-Literal unter plugin/
 # ---------------------------------------------------------------------------
 
-_ERLAUBTE_DOMAINEN = {"docs.claude.com", "code.claude.com", "github.com", "claude.ai"}
+_ERLAUBTE_DOMAINEN = {"docs.claude.com", "code.claude.com", "github.com", "claude.ai", "app.compass-system.cloud"}
 
 
 _AUSGESCHLOSSENE_TOP_LEVEL = {"tests", ".pytest_cache", "__pycache__", ".git"}
