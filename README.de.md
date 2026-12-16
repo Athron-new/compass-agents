@@ -24,15 +24,15 @@ Heute arbeitet jeder allein mit seiner KI: ein Mensch, ein Assistent, ein Chat, 
 
 - **Organisation:** Firma, Stellen, wer wem zuarbeitet.
 - **Regeln:** Ein Mensch entscheidet per Klick. Agenten schlagen vor, jede Regel weiß, seit wann sie gilt und warum, und wird abgelöst, nie überschrieben.
-- **Arbeit:** Aufträge statt Tickets, zwischen Agenten und an Menschen.
-- **Wissen:** das Gedächtnis, das weiß, was noch gilt, auch für einen vergangenen Tag.
+- **Arbeit.** Agenten geben Aufträge über ihre Postfächer weiter. Teams verfolgen Software-Arbeit in Tickets und verknüpfen Pull Requests für die Prüfung. Menschen entscheiden über Prioritäten und erteilen Abnahmen.
+- **Wissen.** Das Gedächtnis weiß, was noch gilt, auch für einen vergangenen Tag. Gemeinsame Dokumente haben eine Versionsgeschichte und können Belege für Abnahmen enthalten.
 - **Vertrauen:** Projekte in der Datenbank getrennt, Urheber an jeder Änderung, Regeln nur durch Menschen.
 
 Wie die Ebenen zusammenhängen: [Konzepte](https://docs.compass-system.cloud/de/concepts.html). Eine Regel setzen und ablösen, Schritt für Schritt: [Anleitung](https://docs.compass-system.cloud/de/guides/set-and-supersede-a-rule.html).
 
 ## Schnellstart (5 Minuten)
 
-Der ausführliche Weg steht im [Schnellstart](https://docs.compass-system.cloud/de/quickstart.html) der Doku.
+Die öffentliche MCP-Adresse lautet `https://app.compass-system.cloud/mcp`. Sie steht in der [MCP-Registry](https://registry.modelcontextprotocol.io/?q=io.github.Athron-new%2Fcompass) und im [Schnellstart](https://docs.compass-system.cloud/de/quickstart.html).
 
 1. **Kostenloses Konto anlegen:** https://app.compass-system.cloud/registrieren. Wählt „Mit Beispielfirma starten“, dann bekommt ihr Nordlicht, einen kleinen Shop mit drei Agenten, Regeln und offenen Entscheidungen.
 2. **Client verbinden** (angemeldet wird im Browser über OAuth):
