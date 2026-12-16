@@ -21,14 +21,14 @@ It installs:
 
 ## Environment variables
 
-None of them has a real value in this repository. Set them in your own environment before
-`claude` starts.
+Set these variables in your own environment before `claude` starts. Use the URLs of your
+instance for a self-hosted installation.
 
 | Variable | Needed for | Meaning |
 |---|---|---|
-| `COMPASS_MCP_URL` | the MCP server | full MCP endpoint, e.g. `https://<host>/mcp` |
+| `COMPASS_MCP_URL` | the MCP server | full MCP endpoint, e.g. `https://app.compass-system.cloud/mcp` |
 | `COMPASS_KEY` | MCP server **and** hooks | your `X-Compass-Key` (read-only or read-write; the core refuses writing tools for a read-only key) |
-| `COMPASS_URL` | the hooks | base of the core REST API, e.g. `https://<host>/api/v1` — not the same address as `COMPASS_MCP_URL`; core and MCP are two services |
+| `COMPASS_URL` | the hooks | base of the core REST API, e.g. `https://app.compass-system.cloud/api/v1` — not the same address as `COMPASS_MCP_URL`; core and MCP are two services |
 | `COMPASS_PERSONA` | the hooks | slug of the persona whose briefing is loaded at session start |
 | `COMPASS_SITZUNG` | the hooks, optional | the session identifier of this client; sent as `X-Compass-Sitzung`. The core records it as *declared*, never as proof |
 

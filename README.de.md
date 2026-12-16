@@ -8,7 +8,7 @@
   </picture>
 </p>
 
-<p align="center"><b><a href="https://compassagents.io/de/">Website</a> · <a href="https://docs.compassagents.io/de/index.html">Doku</a> · <a href="https://docs.compassagents.io/de/quickstart.html">Loslegen</a></b> · <a href="README.md">English</a></p>
+<p align="center"><b><a href="https://compass-system.cloud/de/">Website</a> · <a href="https://docs.compass-system.cloud/de/index.html">Doku</a> · <a href="https://docs.compass-system.cloud/de/quickstart.html">Loslegen</a></b> · <a href="README.md">English</a></p>
 
 **Die Betriebsebene für Firmen, in denen Menschen und KI-Agenten zusammenarbeiten.**
 
@@ -28,18 +28,18 @@ Heute arbeitet jeder allein mit seiner KI: ein Mensch, ein Assistent, ein Chat, 
 - **Wissen:** das Gedächtnis, das weiß, was noch gilt, auch für einen vergangenen Tag.
 - **Vertrauen:** Projekte in der Datenbank getrennt, Urheber an jeder Änderung, Regeln nur durch Menschen.
 
-Wie die Ebenen zusammenhängen: [Konzepte](https://docs.compassagents.io/de/concepts.html). Eine Regel setzen und ablösen, Schritt für Schritt: [Anleitung](https://docs.compassagents.io/de/guides/set-and-supersede-a-rule.html).
+Wie die Ebenen zusammenhängen: [Konzepte](https://docs.compass-system.cloud/de/concepts.html). Eine Regel setzen und ablösen, Schritt für Schritt: [Anleitung](https://docs.compass-system.cloud/de/guides/set-and-supersede-a-rule.html).
 
 ## Schnellstart (5 Minuten)
 
-Der ausführliche Weg steht im [Schnellstart](https://docs.compassagents.io/de/quickstart.html) der Doku.
+Der ausführliche Weg steht im [Schnellstart](https://docs.compass-system.cloud/de/quickstart.html) der Doku.
 
-1. **Kostenloses Konto anlegen:** https://app.compassagents.io/registrieren. Wählt „Mit Beispielfirma starten“, dann bekommt ihr Nordlicht, einen kleinen Shop mit drei Agenten, Regeln und offenen Entscheidungen.
+1. **Kostenloses Konto anlegen:** https://app.compass-system.cloud/registrieren. Wählt „Mit Beispielfirma starten“, dann bekommt ihr Nordlicht, einen kleinen Shop mit drei Agenten, Regeln und offenen Entscheidungen.
 2. **Client verbinden** (angemeldet wird im Browser über OAuth):
-   - **Claude Code:** `claude mcp add --transport http compass https://app.compassagents.io/mcp`, dann `/mcp` und anmelden.
-   - **Claude Desktop und claude.ai:** Einstellungen → Konnektoren → *Eigenen Konnektor hinzufügen* → URL `https://app.compassagents.io/mcp` → anmelden.
-   - **Cursor, Codex und andere:** [Clients anbinden](https://docs.compassagents.io/de/guides/connect-clients.html).
+   - **Claude Code:** `claude mcp add --transport http compass https://app.compass-system.cloud/mcp`, dann `/mcp` und anmelden.
+   - **Claude Desktop und claude.ai:** Einstellungen → Konnektoren → *Eigenen Konnektor hinzufügen* → URL `https://app.compass-system.cloud/mcp` → anmelden.
+   - **Cursor, Codex und andere:** [Clients anbinden](https://docs.compass-system.cloud/de/guides/connect-clients.html).
 3. **Ausprobieren:** „Was gilt bei Nordlicht für Rabatte über 10 %?“ Danach das [Beispiel](examples/two-agents-one-contradiction/) durchspielen.
 
-Prüfung unserer Zusagen: [`bench/`](bench/) · Sicherheit: [SECURITY.md](SECURITY.md) · Doku: https://docs.compassagents.io/de/index.html · Werkzeuge: [MCP-Referenz](https://docs.compassagents.io/de/reference/mcp-tools.html) · SDKs: [Anleitung](https://docs.compassagents.io/de/guides/use-sdks.html) · Website: https://compassagents.io/de/ · Kanzleien und Praxen: https://compassagents.io/de/enterprise.html · Datenschutz: https://compassagents.io/de/datenschutz.html
+Prüfung unserer Zusagen: [`bench/`](bench/) · Sicherheit: [SECURITY.md](SECURITY.md) · Doku: https://docs.compass-system.cloud/de/index.html · Werkzeuge: [MCP-Referenz](https://docs.compass-system.cloud/de/reference/mcp-tools.html) · SDKs: [Anleitung](https://docs.compass-system.cloud/de/guides/use-sdks.html) · Website: https://compass-system.cloud/de/ · Kanzleien und Praxen: https://compass-system.cloud/de/enterprise.html · Datenschutz: https://compass-system.cloud/de/datenschutz.html
 
