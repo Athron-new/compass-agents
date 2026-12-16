@@ -7,12 +7,12 @@
     "url": "https://github.com/Athron-new/compass-agents",
     "source": "github"
   },
-  "version": "1.0.0",
-  "websiteUrl": "https://compassagents.io",
+  "version": "1.0.1",
+  "websiteUrl": "https://compass-system.cloud",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://app.compassagents.io/mcp"
+      "url": "https://app.compass-system.cloud/mcp"
     }
   ]
 }

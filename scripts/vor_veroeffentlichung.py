@@ -5,7 +5,8 @@
     python3 scripts/vor_veroeffentlichung.py --erlaube-platzhalter   # CI: placeholders allowed
 
 Scans every text file in the tree (not `.git`) for: internal ticket and decision references, names of
-people and customers, internal paths, IP addresses, e-mail addresses, and secret-shaped strings. Exit 0 =
+people and customers, internal paths, IP addresses, e-mail addresses, retired product domains and
+secret-shaped strings. Exit 0 =
 no finding, 1 = findings (every one printed with file and line; values of secret-shaped strings are
 NEVER printed, only their length), 2 = the scan itself could not run (no files found).
 
@@ -23,6 +24,7 @@ WURZEL = Path(__file__).resolve().parents[1]
 
 # (rule, regex, secret?) -- secret=True: the matched text is never printed.
 REGELN: list[tuple[str, re.Pattern[str], bool]] = [
+    ("alte-produkt-domain", re.compile(r"\bcompassagents[.]io\b", re.I), False),
     ("ticket", re.compile(r"\b(?:COMPASS|ATH)-\d+\b"), False),
     ("aussage", re.compile(r"\bAussage \d+\b|\bZ\.\d{2,}\b|\bFrage \d{3}\b"), False),
     ("person", re.compile(r"carsten|urbanski", re.I), False),
