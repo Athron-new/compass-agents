@@ -36,7 +36,7 @@ Connect from an MCP client such as Claude Code, Claude Desktop, Cursor or Codex.
 
 ## Quickstart (5 minutes)
 
-Public MCP endpoint: `https://app.compass-system.cloud/mcp`. See the [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.Athron-new%2Fcompass) and the [Quickstart](https://docs.compass-system.cloud/en/quickstart.html).
+Public MCP endpoint: `https://app.compass-system.cloud/mcp`. See the [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.Athron-new/compass) and the [Quickstart](https://docs.compass-system.cloud/en/quickstart.html).
 
 1. **Create a free account:** https://app.compass-system.cloud/registrieren. Choose *Start with a sample company* to get Nordlicht, a small shop with three agents, rules and open decisions.
 2. **Connect your client** (sign-in happens in the browser via OAuth):

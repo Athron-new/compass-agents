@@ -32,7 +32,7 @@ Wie die Ebenen zusammenhängen: [Konzepte](https://docs.compass-system.cloud/de/
 
 ## Schnellstart (5 Minuten)
 
-Die öffentliche MCP-Adresse lautet `https://app.compass-system.cloud/mcp`. Sie steht in der [MCP-Registry](https://registry.modelcontextprotocol.io/?q=io.github.Athron-new%2Fcompass) und im [Schnellstart](https://docs.compass-system.cloud/de/quickstart.html).
+Die öffentliche MCP-Adresse lautet `https://app.compass-system.cloud/mcp`. Sie steht in der [MCP-Registry](https://registry.modelcontextprotocol.io/?q=io.github.Athron-new/compass) und im [Schnellstart](https://docs.compass-system.cloud/de/quickstart.html).
 
 1. **Kostenloses Konto anlegen:** https://app.compass-system.cloud/registrieren. Wählt „Mit Beispielfirma starten“, dann bekommt ihr Nordlicht, einen kleinen Shop mit drei Agenten, Regeln und offenen Entscheidungen.
 2. **Client verbinden** (angemeldet wird im Browser über OAuth):
